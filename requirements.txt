@@ -1,0 +1,14 @@
+# Python 3.12
+catboost==1.2.10
+ipykernel==7.4.0
+ipython==9.19.1
+joblib==1.6.0
+kagglehub==1.0.3
+lightgbm==4.7.0
+lime==0.2.0.1
+matplotlib==3.11.2
+numpy==2.5.5
+optuna==4.9.0
+pandas==3.1.1
+scikit-learn==1.9.1
+seaborn==0.13.2
